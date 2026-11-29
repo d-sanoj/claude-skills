@@ -1,0 +1,12 @@
+Unused files (2)
+src/main.js
+src/orphan.js
+Unused devDependencies (1)
+axe-core  package.json:18:6
+Unused exports (4)
+BACKGROUND                  src/config.js:2:14
+THEME                       src/config.js:1:14
+findChrome        function  src/util.js:1:17
+deadHelper        function  src/util.js:10:17
+Unresolved imports (1)
+/core/index.js            src/util.js:1:23
