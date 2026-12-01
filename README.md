@@ -14,6 +14,7 @@ A collection of Claude skills I build and improve. Each folder is one skill, wit
 - **Log triager** — [log-triage](log-triage): find the real cause of a failing build before fixing anything — first real error, traceback as one unit, summaries are not causes — with a script that does the mechanical part. Eighth skill in this repo.
 - **Scope guard** — [scope-guard](scope-guard): keep your coding agent inside the scope it declared — a declared scope, a baseline, and a checker that gates the diff instead of trusting a line in CLAUDE.md. Ninth skill in this repo.
 - **Flake hunter** — [flake-hunt](flake-hunt): find the flaky test before it eats your morning — run the suite N times, name every test that changed its answer, isolate each suspect alone, and quarantine what it finds. Tenth skill in this repo.
+- **Readme runner** — [readme-run](readme-run): run every runnable example in a README, in order and standalone, and name the ones that fail for a reader who copies them. Thirteenth skill in this repo.
 
 ## Install
 
