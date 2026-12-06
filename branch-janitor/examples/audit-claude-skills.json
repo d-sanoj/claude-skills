@@ -1,0 +1,66 @@
+{
+  "repo": "/home/hatch/workspace/claude-skills",
+  "base": "main",
+  "remote": "origin",
+  "current_branch": "main",
+  "gh_available": true,
+  "branches": 3,
+  "delete": 1,
+  "ask": 0,
+  "keep": 2,
+  "results": [
+    {
+      "kind": "local",
+      "name": "main",
+      "sha": "b55fcbafd24dba207123faf3cfcc2dbada0f2775",
+      "last_commit_unix": 1796395768,
+      "last_commit": "2026-12-04",
+      "author": "Sanoj D",
+      "age_days": 2,
+      "reasons": [
+        "base branch"
+      ],
+      "pr_state": "NONE",
+      "pr_number": null,
+      "pr_title": null,
+      "tags": [],
+      "verdict": "KEEP"
+    },
+    {
+      "kind": "remote",
+      "name": "main",
+      "sha": "b55fcbafd24dba207123faf3cfcc2dbada0f2775",
+      "last_commit_unix": 1796395768,
+      "last_commit": "2026-12-04",
+      "author": "Sanoj D",
+      "age_days": 2,
+      "reasons": [
+        "base branch"
+      ],
+      "pr_state": "NONE",
+      "pr_number": null,
+      "pr_title": null,
+      "tags": [],
+      "verdict": "KEEP"
+    },
+    {
+      "kind": "remote",
+      "name": "skill/readme-run",
+      "sha": "fd89f1e444b620b2356cb01337727d9843558481",
+      "last_commit_unix": 1796131932,
+      "last_commit": "2026-12-01",
+      "author": "Sanoj D",
+      "age_days": 5,
+      "reasons": [
+        "merged into main (0 unique commits)",
+        "pull request #13 merged"
+      ],
+      "pr_state": "MERGED",
+      "pr_number": 13,
+      "pr_title": "Skill: readme-run",
+      "tags": [],
+      "unique_commits": 0,
+      "verdict": "DELETE"
+    }
+  ]
+}

@@ -1,0 +1,356 @@
+{
+  "repo": "/home/hatch/workspace/sine-portfolio",
+  "base": "main",
+  "remote": "origin",
+  "current_branch": "main",
+  "gh_available": true,
+  "branches": 18,
+  "delete": 15,
+  "ask": 1,
+  "keep": 2,
+  "results": [
+    {
+      "kind": "local",
+      "name": "anim/gather-circle-breaks-into-beads",
+      "sha": "08bf9dc923ca73eff1b9a1ace98468cfc7ba16a1",
+      "last_commit_unix": 1796073567,
+      "last_commit": "2026-11-30",
+      "author": "Sanoj D",
+      "age_days": 6,
+      "reasons": [
+        "merged into main (0 unique commits)",
+        "pull request #53 merged"
+      ],
+      "pr_state": "MERGED",
+      "pr_number": 53,
+      "pr_title": "Site: the loader's circle breaks into its beads instead of fading",
+      "tags": [],
+      "unique_commits": 0,
+      "verdict": "DELETE"
+    },
+    {
+      "kind": "local",
+      "name": "blog/2026-11-29-dead-code-detectors-cry-wolf",
+      "sha": "3086990f1dd79f187cb8fec999c18628b768f37c",
+      "last_commit_unix": 1795966317,
+      "last_commit": "2026-11-29",
+      "author": "Sanoj D",
+      "age_days": 7,
+      "reasons": [
+        "merged into main (0 unique commits)",
+        "pull request #49 merged"
+      ],
+      "pr_state": "MERGED",
+      "pr_number": 49,
+      "pr_title": "Blog: Your dead-code detector cries wolf \u2014 I measured how often on three repos",
+      "tags": [],
+      "unique_commits": 0,
+      "verdict": "DELETE"
+    },
+    {
+      "kind": "local",
+      "name": "blog/2026-12-01-readme-examples-one-section",
+      "sha": "4f5d860d8658e3e3dfb305e9e0769ad990ecd0bb",
+      "last_commit_unix": 1796137654,
+      "last_commit": "2026-12-01",
+      "author": "Sanoj D",
+      "age_days": 5,
+      "reasons": [
+        "merged into main (0 unique commits)",
+        "pull request #54 merged"
+      ],
+      "pr_state": "MERGED",
+      "pr_number": 54,
+      "pr_title": "Blog: Your README's examples work \u2014 until a reader copies just one section",
+      "tags": [],
+      "unique_commits": 0,
+      "verdict": "DELETE"
+    },
+    {
+      "kind": "local",
+      "name": "blog/2026-12-04-readme-listed-11-repo-had-13",
+      "sha": "e62d0cd13e1a529ee88080b0bced34f7057e432a",
+      "last_commit_unix": 1796395837,
+      "last_commit": "2026-12-04",
+      "author": "Sanoj D",
+      "age_days": 2,
+      "reasons": [
+        "merged into main (0 unique commits)",
+        "pull request #61 merged"
+      ],
+      "pr_state": "MERGED",
+      "pr_number": 61,
+      "pr_title": "Blog: My README listed 11 skills. The repo had 13.",
+      "tags": [],
+      "unique_commits": 0,
+      "verdict": "DELETE"
+    },
+    {
+      "kind": "local",
+      "name": "docs/readme-refresh",
+      "sha": "74bc2e00092c44e234eebecb7b97626749348f1b",
+      "last_commit_unix": 1795896772,
+      "last_commit": "2026-11-28",
+      "author": "Sanoj D",
+      "age_days": 8,
+      "reasons": [
+        "merged into main (0 unique commits)",
+        "pull request #48 merged"
+      ],
+      "pr_state": "MERGED",
+      "pr_number": 48,
+      "pr_title": "Refresh README visuals for the #181818 palette and the sine page on phones",
+      "tags": [],
+      "unique_commits": 0,
+      "verdict": "DELETE"
+    },
+    {
+      "kind": "local",
+      "name": "fix/blog-branch-links",
+      "sha": "15abadfcf1888a9f7465ae3c939232f19738b92a",
+      "last_commit_unix": 1795622884,
+      "last_commit": "2026-11-25",
+      "author": "Sanoj D",
+      "age_days": 11,
+      "reasons": [
+        "merged into main (0 unique commits)",
+        "pull request #40 merged"
+      ],
+      "pr_state": "MERGED",
+      "pr_number": 40,
+      "pr_title": "Fix: point blog repo links at main instead of deleted branches",
+      "tags": [],
+      "unique_commits": 0,
+      "verdict": "DELETE"
+    },
+    {
+      "kind": "local",
+      "name": "fix/epigcorpus-blog-link",
+      "sha": "a39fb9e613d7b1d902daf2464d1e02a6fc36e44f",
+      "last_commit_unix": 1795724833,
+      "last_commit": "2026-11-26",
+      "author": "Sanoj D",
+      "age_days": 10,
+      "reasons": [
+        "merged into main (0 unique commits)",
+        "pull request #41 merged"
+      ],
+      "pr_state": "MERGED",
+      "pr_number": 41,
+      "pr_title": "Fix: point EpigCorpus research link at main",
+      "tags": [],
+      "unique_commits": 0,
+      "verdict": "DELETE"
+    },
+    {
+      "kind": "local",
+      "name": "fix/matrix-post-gist-links",
+      "sha": "bf2d7fbd642dbaa5a4cfdaff61b7caf8659c0ed3",
+      "last_commit_unix": 1796263450,
+      "last_commit": "2026-12-02",
+      "author": "Sanoj D",
+      "age_days": 3,
+      "reasons": [
+        "merged into main (0 unique commits)",
+        "pull request #59 merged"
+      ],
+      "pr_state": "MERGED",
+      "pr_number": 59,
+      "pr_title": "Point matrix post experiment links at the gist",
+      "tags": [],
+      "unique_commits": 0,
+      "verdict": "DELETE"
+    },
+    {
+      "kind": "local",
+      "name": "fix/measure-chrome-cleanup",
+      "sha": "63c00b3f1f8f29a3b98f32c0b1f953bd3c2e68a2",
+      "last_commit_unix": 1794845742,
+      "last_commit": "2026-11-16",
+      "author": "Sanoj D",
+      "age_days": 20,
+      "reasons": [
+        "patch-equivalent: all 1 commit(s) already on main as other commits (same patch, different commit id \u2014 e.g. squash/rebase merge, or a re-created commit)",
+        "pull request #24 merged"
+      ],
+      "pr_state": "MERGED",
+      "pr_number": 24,
+      "pr_title": "Build: wait for Chrome to exit before deleting its profile dir",
+      "tags": [],
+      "unique_commits": 1,
+      "cherry_plus": 0,
+      "cherry_minus": 1,
+      "verdict": "DELETE"
+    },
+    {
+      "kind": "local",
+      "name": "fix/sine-links-right-click",
+      "sha": "8321019aad1d3209675e958d64a06301c15791d9",
+      "last_commit_unix": 1795185104,
+      "last_commit": "2026-11-20",
+      "author": "Sanoj D",
+      "age_days": 16,
+      "reasons": [
+        "merged into main (0 unique commits)",
+        "pull request #34 merged"
+      ],
+      "pr_state": "MERGED",
+      "pr_number": 34,
+      "pr_title": "Sine page: invisible anchors over the sine links, so right-click works",
+      "tags": [],
+      "unique_commits": 0,
+      "verdict": "DELETE"
+    },
+    {
+      "kind": "local",
+      "name": "main",
+      "sha": "698c48f5794e75e06c96952421568c5758c5987e",
+      "last_commit_unix": 1796537663,
+      "last_commit": "2026-12-06",
+      "author": "Sanoj D",
+      "age_days": 0,
+      "reasons": [
+        "base branch"
+      ],
+      "pr_state": "NONE",
+      "pr_number": null,
+      "pr_title": null,
+      "tags": [],
+      "verdict": "KEEP"
+    },
+    {
+      "kind": "local",
+      "name": "restructure/blog-folders",
+      "sha": "3cbb407765a84180c722d6684aa3fb805f5d356e",
+      "last_commit_unix": 1794933556,
+      "last_commit": "2026-11-17",
+      "author": "Sanoj D",
+      "age_days": 19,
+      "reasons": [
+        "1 unique commit(s) not on main",
+        "1 commit(s) with no equivalent patch",
+        "pull request #26 closed unmerged"
+      ],
+      "pr_state": "CLOSED",
+      "pr_number": 26,
+      "pr_title": "Blog: one folder per post (blog-<n>-<MM>-<DD>-<YYYY>), images in img/",
+      "tags": [],
+      "unique_commits": 1,
+      "cherry_plus": 1,
+      "cherry_minus": 0,
+      "verdict": "ASK"
+    },
+    {
+      "kind": "local",
+      "name": "site/sine-portfolio-first-project",
+      "sha": "c4216204201aa38c6f7889a7b4fde5227ab4a3a0",
+      "last_commit_unix": 1796537577,
+      "last_commit": "2026-12-06",
+      "author": "Sanoj D",
+      "age_days": 0,
+      "reasons": [
+        "merged into main (0 unique commits)",
+        "pull request #63 merged"
+      ],
+      "pr_state": "MERGED",
+      "pr_number": 63,
+      "pr_title": "Sine Portfolio first in Selected work",
+      "tags": [],
+      "unique_commits": 0,
+      "verdict": "DELETE"
+    },
+    {
+      "kind": "remote",
+      "name": "blog/2026-11-18-chunk-by-section-not-by-word-count",
+      "sha": "cd109766766a191f7426a93c8a79514c9ac17d2f",
+      "last_commit_unix": 1795009107,
+      "last_commit": "2026-11-18",
+      "author": "Sanoj D",
+      "age_days": 18,
+      "reasons": [
+        "merged into main (0 unique commits)",
+        "pull request #30 merged"
+      ],
+      "pr_state": "MERGED",
+      "pr_number": 30,
+      "pr_title": "Blog: I chunked my blog by section. Retrieval jumped from 73% to 91%.",
+      "tags": [],
+      "unique_commits": 0,
+      "verdict": "DELETE"
+    },
+    {
+      "kind": "remote",
+      "name": "blog/2026-11-26-what-0-7-actually-means",
+      "sha": "2446f6c378ab934112d37b54e7a3703e2e39b75c",
+      "last_commit_unix": 1795702396,
+      "last_commit": "2026-11-26",
+      "author": "Sanoj D",
+      "age_days": 10,
+      "reasons": [
+        "merged into main (0 unique commits)",
+        "pull request #42 merged"
+      ],
+      "pr_state": "MERGED",
+      "pr_number": 42,
+      "pr_title": "Blog: What 0.7 actually means: cosine similarity, measured",
+      "tags": [],
+      "unique_commits": 0,
+      "verdict": "DELETE"
+    },
+    {
+      "kind": "remote",
+      "name": "blog/2026-11-27-link-rot-is-self-inflicted",
+      "sha": "a9d87c4d9f7f7ffeb0e10c225181e24582e94abd",
+      "last_commit_unix": 1795792999,
+      "last_commit": "2026-11-27",
+      "author": "Sanoj D",
+      "age_days": 9,
+      "reasons": [
+        "merged into main (0 unique commits)",
+        "pull request #43 merged"
+      ],
+      "pr_state": "MERGED",
+      "pr_number": 43,
+      "pr_title": "Blog: Link rot is mostly self-inflicted",
+      "tags": [],
+      "unique_commits": 0,
+      "verdict": "DELETE"
+    },
+    {
+      "kind": "remote",
+      "name": "blog/2026-12-01-readme-examples-one-section",
+      "sha": "e9f63b5c66e208c1711c420e0c8d067e475e96a6",
+      "last_commit_unix": 1796131532,
+      "last_commit": "2026-12-01",
+      "author": "Sanoj D",
+      "age_days": 5,
+      "reasons": [
+        "merged into main (0 unique commits)",
+        "pull request #54 merged"
+      ],
+      "pr_state": "MERGED",
+      "pr_number": 54,
+      "pr_title": "Blog: Your README's examples work \u2014 until a reader copies just one section",
+      "tags": [],
+      "unique_commits": 0,
+      "verdict": "DELETE"
+    },
+    {
+      "kind": "remote",
+      "name": "main",
+      "sha": "698c48f5794e75e06c96952421568c5758c5987e",
+      "last_commit_unix": 1796537663,
+      "last_commit": "2026-12-06",
+      "author": "Sanoj D",
+      "age_days": 0,
+      "reasons": [
+        "base branch"
+      ],
+      "pr_state": "NONE",
+      "pr_number": null,
+      "pr_title": null,
+      "tags": [],
+      "verdict": "KEEP"
+    }
+  ]
+}
