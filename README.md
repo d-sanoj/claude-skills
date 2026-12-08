@@ -19,6 +19,7 @@ A collection of Claude skills I build and improve. Each folder is one skill, wit
 - **Readme runner** — [readme-run](readme-run): run every runnable example in a README, in order and standalone, and name the ones that fail for a reader who copies them. Thirteenth skill in this repo.
 - **Readme-sync** — [readme-sync](readme-sync): check a repo README's index list against the folders on disk and fix the drift — missing entries, orphans, wrong order, wrong ordinals. Fourteenth skill in this repo.
 - **Branch-janitor** — [branch-janitor](branch-janitor): audit a repo's branches and say, with evidence, which ones are safe to delete — and refuse the rest. Fifteenth skill in this repo.
+- **Claim-check** — [claim-check](claim-check): check every dated claim in a draft against a live primary source, checked the same day — and refuse the ones that don't trace. Sixteenth skill in this repo.
 
 ## Install
 
