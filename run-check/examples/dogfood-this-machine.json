@@ -1,0 +1,282 @@
+{
+  "machine": {
+    "free_disk_gb": 140.1,
+    "gpu_gb": 0,
+    "machine": "shared virtual machine used for the blog's runs (DR-Tulu2-4B, Ergo check)",
+    "measured": "2026-12-10",
+    "notes": [
+      "Free disk is the /home/hatch volume: 140.1 GB decimal (df --output=avail -B1, December 10, 2026; the exact byte count moves as the machine writes). `df -BG` reports the same space as 131G, in GiB. `df -BG /` reads 8G, but / is a small overlay mount -- the weights would land on /home/hatch, so that is the number that counts.",
+      "RAM is MemTotal 8,189,844 KiB (7.8 GiB, 8.4 GB decimal), measured 2026-12-10. Earlier posts said 7.7 GB for the same machine; this post uses today's measured figure. No verdict changes either way: the nearest call is Tulu, needing 4.5 GB of RAM, well under either figure, and Llama needs 17.7 GB, well over either.",
+      "CPUs: 4 threads (nproc). No GPU: no nvidia-smi on the machine."
+    ],
+    "ram_gb": 8.4
+  },
+  "checked": "2026-12-10",
+  "cases": [
+    {
+      "model": "ergo-mxfp4",
+      "weights_gb": 626,
+      "params_b": 1100,
+      "precision": "mxfp4",
+      "weights_estimated": false,
+      "checks": [
+        {
+          "check": "disk",
+          "need_gb": 688.6,
+          "have_gb": 140.1,
+          "result": "FAIL",
+          "detail": "download 626 GB + 10% headroom = 688.6 GB vs 140.1 GB free"
+        },
+        {
+          "check": "gpu",
+          "need_gb": 719.9,
+          "have_gb": 0,
+          "result": "FAIL",
+          "detail": "no GPU on this machine"
+        },
+        {
+          "check": "ram",
+          "need_gb": 688.6,
+          "have_gb": 8.4,
+          "result": "FAIL",
+          "detail": "CPU path: weights 626 GB x 1.10 + 0.0 GB KV = 688.6 GB vs 8.4 GB"
+        },
+        {
+          "check": "cpu-size",
+          "need_gb": null,
+          "have_gb": null,
+          "result": "FAIL",
+          "detail": "1100B parameters is over the 14.0B rule-of-thumb limit for a practical CPU-only run"
+        }
+      ],
+      "verdict": "DOES-NOT-RUN",
+      "reasons": [
+        "disk: needs 688.6 GB, has 140.1 GB",
+        "gpu: no GPU on this machine",
+        "ram: needs 688.6 GB, has 8.4 GB",
+        "cpu-size: 1100B parameters is too large for a practical CPU-only run"
+      ],
+      "suggestions": [
+        "free disk space, download to a bigger volume, or pick a smaller checkpoint",
+        "quantize to a smaller file, or run on a machine with more RAM",
+        "use a GPU machine, or a smaller or quantized model"
+      ],
+      "machine": {
+        "free_disk_gb": 140.1,
+        "gpu_gb": 0,
+        "ram_gb": 8.4,
+        "kv_gb": 0.0
+      }
+    },
+    {
+      "model": "ergo-mxfp8",
+      "weights_gb": 1170,
+      "params_b": 1100,
+      "precision": "mxfp8",
+      "weights_estimated": false,
+      "checks": [
+        {
+          "check": "disk",
+          "need_gb": 1287.0,
+          "have_gb": 140.1,
+          "result": "FAIL",
+          "detail": "download 1170 GB + 10% headroom = 1287.0 GB vs 140.1 GB free"
+        },
+        {
+          "check": "gpu",
+          "need_gb": 1345.5,
+          "have_gb": 0,
+          "result": "FAIL",
+          "detail": "no GPU on this machine"
+        },
+        {
+          "check": "ram",
+          "need_gb": 1287.0,
+          "have_gb": 8.4,
+          "result": "FAIL",
+          "detail": "CPU path: weights 1170 GB x 1.10 + 0.0 GB KV = 1287.0 GB vs 8.4 GB"
+        },
+        {
+          "check": "cpu-size",
+          "need_gb": null,
+          "have_gb": null,
+          "result": "FAIL",
+          "detail": "1100B parameters is over the 14.0B rule-of-thumb limit for a practical CPU-only run"
+        }
+      ],
+      "verdict": "DOES-NOT-RUN",
+      "reasons": [
+        "disk: needs 1287.0 GB, has 140.1 GB",
+        "gpu: no GPU on this machine",
+        "ram: needs 1287.0 GB, has 8.4 GB",
+        "cpu-size: 1100B parameters is too large for a practical CPU-only run"
+      ],
+      "suggestions": [
+        "free disk space, download to a bigger volume, or pick a smaller checkpoint",
+        "quantize to a smaller file, or run on a machine with more RAM",
+        "use a GPU machine, or a smaller or quantized model"
+      ],
+      "machine": {
+        "free_disk_gb": 140.1,
+        "gpu_gb": 0,
+        "ram_gb": 8.4,
+        "kv_gb": 0.0
+      }
+    },
+    {
+      "model": "ergo-bf16",
+      "weights_gb": 2220,
+      "params_b": 1100,
+      "precision": "bf16",
+      "weights_estimated": false,
+      "checks": [
+        {
+          "check": "disk",
+          "need_gb": 2442.0,
+          "have_gb": 140.1,
+          "result": "FAIL",
+          "detail": "download 2220 GB + 10% headroom = 2442.0 GB vs 140.1 GB free"
+        },
+        {
+          "check": "gpu",
+          "need_gb": 2553.0,
+          "have_gb": 0,
+          "result": "FAIL",
+          "detail": "no GPU on this machine"
+        },
+        {
+          "check": "ram",
+          "need_gb": 2442.0,
+          "have_gb": 8.4,
+          "result": "FAIL",
+          "detail": "CPU path: weights 2220 GB x 1.10 + 0.0 GB KV = 2442.0 GB vs 8.4 GB"
+        },
+        {
+          "check": "cpu-size",
+          "need_gb": null,
+          "have_gb": null,
+          "result": "FAIL",
+          "detail": "1100B parameters is over the 14.0B rule-of-thumb limit for a practical CPU-only run"
+        }
+      ],
+      "verdict": "DOES-NOT-RUN",
+      "reasons": [
+        "disk: needs 2442.0 GB, has 140.1 GB",
+        "gpu: no GPU on this machine",
+        "ram: needs 2442.0 GB, has 8.4 GB",
+        "cpu-size: 1100B parameters is too large for a practical CPU-only run"
+      ],
+      "suggestions": [
+        "free disk space, download to a bigger volume, or pick a smaller checkpoint",
+        "quantize to a smaller file, or run on a machine with more RAM",
+        "use a GPU machine, or a smaller or quantized model"
+      ],
+      "machine": {
+        "free_disk_gb": 140.1,
+        "gpu_gb": 0,
+        "ram_gb": 8.4,
+        "kv_gb": 0.0
+      }
+    },
+    {
+      "model": "llama-3.1-8b-bf16",
+      "weights_gb": 16.06,
+      "params_b": 8.03,
+      "precision": "bf16",
+      "weights_estimated": false,
+      "checks": [
+        {
+          "check": "disk",
+          "need_gb": 17.67,
+          "have_gb": 140.1,
+          "result": "PASS",
+          "detail": "download 16.06 GB + 10% headroom = 17.7 GB vs 140.1 GB free"
+        },
+        {
+          "check": "gpu",
+          "need_gb": 18.47,
+          "have_gb": 0,
+          "result": "FAIL",
+          "detail": "no GPU on this machine"
+        },
+        {
+          "check": "ram",
+          "need_gb": 17.67,
+          "have_gb": 8.4,
+          "result": "FAIL",
+          "detail": "CPU path: weights 16.06 GB x 1.10 + 0.0 GB KV = 17.7 GB vs 8.4 GB"
+        },
+        {
+          "check": "cpu-size",
+          "need_gb": null,
+          "have_gb": null,
+          "result": "PASS",
+          "detail": "8.03B parameters is within the 14.0B rule-of-thumb limit for a CPU-only run"
+        }
+      ],
+      "verdict": "DOES-NOT-RUN",
+      "reasons": [
+        "gpu: no GPU on this machine",
+        "ram: needs 17.7 GB, has 8.4 GB"
+      ],
+      "suggestions": [
+        "quantize to a smaller file, or run on a machine with more RAM"
+      ],
+      "machine": {
+        "free_disk_gb": 140.1,
+        "gpu_gb": 0,
+        "ram_gb": 8.4,
+        "kv_gb": 0.0
+      }
+    },
+    {
+      "model": "dr-tulu2-4b-q4_k_m",
+      "weights_gb": 2.6,
+      "params_b": 4,
+      "precision": "q4",
+      "weights_estimated": false,
+      "checks": [
+        {
+          "check": "disk",
+          "need_gb": 2.86,
+          "have_gb": 140.1,
+          "result": "PASS",
+          "detail": "download 2.6 GB + 10% headroom = 2.9 GB vs 140.1 GB free"
+        },
+        {
+          "check": "gpu",
+          "need_gb": 4.6,
+          "have_gb": 0,
+          "result": "FAIL",
+          "detail": "no GPU on this machine"
+        },
+        {
+          "check": "ram",
+          "need_gb": 4.47,
+          "have_gb": 8.4,
+          "result": "PASS",
+          "detail": "CPU path: weights 2.6 GB x 1.10 + 1.61 GB KV = 4.5 GB vs 8.4 GB"
+        },
+        {
+          "check": "cpu-size",
+          "need_gb": null,
+          "have_gb": null,
+          "result": "PASS",
+          "detail": "4B parameters is within the 14.0B rule-of-thumb limit for a CPU-only run"
+        }
+      ],
+      "verdict": "RUNS-WITH-CAVEATS",
+      "reasons": [
+        "gpu: no GPU on this machine",
+        "cpu-only: expect a few tokens a second"
+      ],
+      "suggestions": [],
+      "machine": {
+        "free_disk_gb": 140.1,
+        "gpu_gb": 0,
+        "ram_gb": 8.4,
+        "kv_gb": 1.61
+      }
+    }
+  ]
+}

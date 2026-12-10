@@ -1,0 +1,12 @@
+{
+  "free_disk_gb": 140.1,
+  "gpu_gb": 0,
+  "machine": "shared virtual machine used for the blog's runs (DR-Tulu2-4B, Ergo check)",
+  "measured": "2026-12-10",
+  "notes": [
+    "Free disk is the /home/hatch volume: 140.1 GB decimal (df --output=avail -B1, December 10, 2026; the exact byte count moves as the machine writes). `df -BG` reports the same space as 131G, in GiB. `df -BG /` reads 8G, but / is a small overlay mount -- the weights would land on /home/hatch, so that is the number that counts.",
+    "RAM is MemTotal 8,189,844 KiB (7.8 GiB, 8.4 GB decimal), measured 2026-12-10. Earlier posts said 7.7 GB for the same machine; this post uses today's measured figure. No verdict changes either way: the nearest call is Tulu, needing 4.5 GB of RAM, well under either figure, and Llama needs 17.7 GB, well over either.",
+    "CPUs: 4 threads (nproc). No GPU: no nvidia-smi on the machine."
+  ],
+  "ram_gb": 8.4
+}
