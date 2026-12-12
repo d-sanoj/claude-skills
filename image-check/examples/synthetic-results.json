@@ -1,0 +1,205 @@
+[
+  {
+    "file": "01-centered.png",
+    "truth": "ok",
+    "note": "content margins 60/60 by construction",
+    "margins": {
+      "left": 60,
+      "right": 60,
+      "top": 29,
+      "bottom": 89
+    },
+    "flags": [],
+    "edge_pixels": {
+      "left": 0,
+      "right": 0,
+      "top": 0,
+      "bottom": 0
+    },
+    "background": "#131313"
+  },
+  {
+    "file": "02-cutoff-title.png",
+    "truth": "EDGE-TOUCH",
+    "note": "title drawn at x=-14",
+    "margins": {
+      "left": 0,
+      "right": 60,
+      "top": 29,
+      "bottom": 89
+    },
+    "flags": [
+      "EDGE-TOUCH:left",
+      "OFF-CENTER"
+    ],
+    "edge_pixels": {
+      "left": 10,
+      "right": 0,
+      "top": 0,
+      "bottom": 0
+    },
+    "background": "#131313"
+  },
+  {
+    "file": "03-offcenter-24-57.png",
+    "truth": "OFF-CENTER",
+    "note": "margins 24/57 by construction",
+    "margins": {
+      "left": 24,
+      "right": 57,
+      "top": 29,
+      "bottom": 89
+    },
+    "flags": [
+      "OFF-CENTER"
+    ],
+    "edge_pixels": {
+      "left": 0,
+      "right": 0,
+      "top": 0,
+      "bottom": 0
+    },
+    "background": "#131313"
+  },
+  {
+    "file": "04-decorative-wave.png",
+    "truth": "deliberate edge touch",
+    "note": "wave spans full width on purpose",
+    "margins": {
+      "left": 0,
+      "right": 2,
+      "top": 29,
+      "bottom": 21
+    },
+    "flags": [
+      "EDGE-TOUCH:left,right"
+    ],
+    "edge_pixels": {
+      "left": 3,
+      "right": 0,
+      "top": 0,
+      "bottom": 0
+    },
+    "background": "#131313"
+  },
+  {
+    "file": "05-gradient-bg.png",
+    "truth": "ok layout, hard background",
+    "note": "background lightens 19 to 69 top to bottom",
+    "margins": {
+      "left": 0,
+      "right": 0,
+      "top": 29,
+      "bottom": 0
+    },
+    "flags": [
+      "EDGE-TOUCH:bottom,left,right"
+    ],
+    "edge_pixels": {
+      "left": 250,
+      "right": 250,
+      "top": 0,
+      "bottom": 900
+    },
+    "background": "#131313"
+  },
+  {
+    "file": "06-light-bg.png",
+    "truth": "ok",
+    "note": "near-white background, dark ink",
+    "margins": {
+      "left": 60,
+      "right": 60,
+      "top": 29,
+      "bottom": 185
+    },
+    "flags": [],
+    "edge_pixels": {
+      "left": 0,
+      "right": 0,
+      "top": 0,
+      "bottom": 0
+    },
+    "background": "#faf8f0"
+  },
+  {
+    "file": "07-transparent.png",
+    "truth": "ok",
+    "note": "alpha 0 background, margins 60/60",
+    "margins": {
+      "left": 60,
+      "right": 60,
+      "top": 80,
+      "bottom": 80
+    },
+    "flags": [],
+    "edge_pixels": {
+      "left": 0,
+      "right": 0,
+      "top": 0,
+      "bottom": 0
+    },
+    "background": "#000000"
+  },
+  {
+    "file": "08-small-offcenter.png",
+    "truth": "OFF-CENTER",
+    "note": "margins 8/19 on 300px wide; diff 11px",
+    "margins": {
+      "left": 8,
+      "right": 19,
+      "top": 30,
+      "bottom": 30
+    },
+    "flags": [
+      "OFF-CENTER"
+    ],
+    "edge_pixels": {
+      "left": 0,
+      "right": 0,
+      "top": 0,
+      "bottom": 0
+    },
+    "background": "#131313"
+  },
+  {
+    "file": "09-centered.jpg",
+    "truth": "ok",
+    "note": "case 01 re-saved as JPEG quality 80",
+    "margins": {
+      "left": 58,
+      "right": 60,
+      "top": 29,
+      "bottom": 89
+    },
+    "flags": [],
+    "edge_pixels": {
+      "left": 0,
+      "right": 0,
+      "top": 0,
+      "bottom": 0
+    },
+    "background": "#131313"
+  },
+  {
+    "file": "10-narrow-left.png",
+    "truth": "deliberate asymmetry",
+    "note": "content ends at x=460 of 900 on purpose",
+    "margins": {
+      "left": 60,
+      "right": 440,
+      "top": 29,
+      "bottom": 89
+    },
+    "flags": [
+      "OFF-CENTER"
+    ],
+    "edge_pixels": {
+      "left": 0,
+      "right": 0,
+      "top": 0,
+      "bottom": 0
+    },
+    "background": "#131313"
+  }
+]
